@@ -8,4 +8,8 @@ public class Main {
         System.out.println("Welcome to Java.");
         System.out.println("Join us and learn Java Programming.");
     }
+
+    public static void sayHello(String message) {
+        System.out.println(message);
+    }
 }
